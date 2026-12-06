@@ -1,0 +1,4 @@
+Mounted Floppy A: vyper.img (166400 bytes, 40x1x9 + Track 0: 10s (Vyper SS))
+SDL2 GUI ready. Press Alt+F12 or Ctrl+Shift+A to exit Mindset System Configuration and boot.
+Saved audio WAV: vyper_audio_too_fast.wav (1073997 stereo frames @ 48000 Hz)
+Simulation finished: 640737280 cycles, 1341 frames, halted=0
